@@ -1,0 +1,10 @@
+{
+  "name": "DvergrHeadlamp",
+  "description": "Craft a Dvergr headlamp early on and change its light colour at a workbench with an easy gem.",
+  "version_number": "0.1.0",
+  "dependencies": [
+    "denikson-BepInExPack_Valheim-5.4.2360",
+    "ValheimModding-Jotunn-2.30.3"
+  ],
+  "website_url": "https://github.com/javidahmed64592/Valheim-DvergrHeadlamp"
+}
