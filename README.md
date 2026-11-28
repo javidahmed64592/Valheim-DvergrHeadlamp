@@ -4,7 +4,7 @@
 
 # DvergrHeadlamp
 
-Craft a Dvergr headlamp early on and change its light colour at a workbench with an easy gem.
+Craft a Dvergr headlamp early on and change its light colour at a workbench with one easy-to-find material.
 
 The **Headlamp** looks like the Dvergr Circlet that Haldor sells and lights your way the same, but you can make it yourself once you have copper, and give its light a colour of your choice.
 
@@ -37,7 +37,7 @@ At a Workbench, each colour has its own recipe. Crafting one swaps the headlamp 
 | Red    | 1 Ruby            |
 
 - The colours show up once you've learned the plain Headlamp's recipe. Each headlamp's icon shows its colour.
-- Switch between colours as often as you like; each switch costs the gem for the new colour.
+- Switch between colours as often as you like; each switch costs the material for the new colour.
 - While you have a coloured headlamp, the plain Headlamp's recipe costs nothing and turns it back to white light.
 - With several headlamps, the one you're wearing is changed first.
 - Other players see your light's colour.

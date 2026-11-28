@@ -41,7 +41,7 @@ internal static class HeadlampPrefabs
                         new RequirementConfig("Copper", 1),
                         new RequirementConfig("SurtlingCore", 1),
                     ]
-                    : [new RequirementConfig(colour.Gem, 1)],
+                    : [new RequirementConfig(colour.Ingredient, 1)],
             };
 
             CustomItem item = new(colour.Prefab, CircletPrefab, config);

@@ -6,18 +6,18 @@ using UnityEngine.Rendering;
 namespace DvergrHeadlamp.Prefabs;
 
 /// <summary>
-/// Each headlamp's icon is the Dvergr Circlet's, with its teal gem recoloured to the headlamp's light, so the icon
+/// Each headlamp's icon is the Dvergr Circlet's, with its teal stone recoloured to the headlamp's light, so the icon
 /// matches the model.
 /// </summary>
 internal static class HeadlampIcons
 {
-    /// <summary>The circlet's gem in its icon: teal to cyan hues, clearly coloured.</summary>
+    /// <summary>The circlet's stone in its icon: teal to cyan hues, clearly coloured.</summary>
     private const float GemHueMin = 0.40f;
     private const float GemHueMax = 0.60f;
     private const float GemMinSaturation = 0.25f;
 
     /// <summary>
-    /// The circlet's icon with the gem in the headlamp's colour, or the icon unchanged where there's no graphics
+    /// The circlet's icon with the stone in the headlamp's colour, or the icon unchanged where there's no graphics
     /// (a dedicated server).
     /// </summary>
     public static Sprite Recolour(Sprite circlet, HeadlampColour colour)
