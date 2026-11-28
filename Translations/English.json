@@ -1,0 +1,14 @@
+{
+  "item_dvergrheadlamp": "Headlamp",
+  "item_dvergrheadlamp_red": "Red Headlamp",
+  "item_dvergrheadlamp_orange": "Orange Headlamp",
+  "item_dvergrheadlamp_pink": "Pink Headlamp",
+  "item_dvergrheadlamp_blue": "Blue Headlamp",
+  "item_dvergrheadlamp_green": "Green Headlamp",
+  "item_dvergrheadlamp_description": "A Dvergr circlet with a lamp to light your way. At a workbench, a gem changes its light's colour: Ruby for red, Amber for orange, an Amber Pearl for pink, a Greydwarf Eye for blue or Guck for green. Going back to plain light is free.",
+  "dvergrheadlamp_brightness": "Headlamp: $1",
+  "dvergrheadlamp_level_dim": "Dim",
+  "dvergrheadlamp_level_normal": "Normal",
+  "dvergrheadlamp_level_bright": "Bright",
+  "dvergrheadlamp_level_off": "Off"
+}
