@@ -8,6 +8,10 @@ Craft a Dvergr headlamp early on and change its light colour at a workbench with
 
 The **Headlamp** looks like the Dvergr Circlet that Haldor sells and lights your way the same, but you can make it yourself once you have copper, and give its light a colour of your choice.
 
+| Without a headlamp | With the Headlamp |
+| :---: | :---: |
+| ![No Headlamp](https://github.com/javidahmed64592/Valheim-DvergrHeadlamp/raw/main/images/outside_no_lamp.png) | ![Plain Headlamp](https://github.com/javidahmed64592/Valheim-DvergrHeadlamp/raw/main/images/outside_neutral_lamp.png) |
+
 ## Crafting It
 
 Craft the Headlamp at a **Workbench**. It has the same armour and durability as the Dvergr Circlet, with soft white light.
@@ -16,6 +20,8 @@ Craft the Headlamp at a **Workbench**. It has the same armour and durability as 
 | ------------- | ------ |
 | Copper        | 1      |
 | Surtling core | 1      |
+
+![Headlamp Recipe](https://github.com/javidahmed64592/Valheim-DvergrHeadlamp/raw/main/images/craft_menu_headlamp.png)
 
 ## Changing the Colour
 
@@ -35,6 +41,24 @@ At a Workbench, each colour has its own recipe. Crafting one swaps the headlamp 
 - While you have a coloured headlamp, the plain Headlamp's recipe costs nothing and turns it back to white light.
 - With several headlamps, the one you're wearing is changed first.
 - Other players see your light's colour.
+
+![Colour Recipes](https://github.com/javidahmed64592/Valheim-DvergrHeadlamp/raw/main/images/craft_menu_colours.png)
+
+### The Colours
+
+| | | |
+| :---: | :---: | :---: |
+| ![Red Headlamp](https://github.com/javidahmed64592/Valheim-DvergrHeadlamp/raw/main/images/model_red_lamp.png) | ![Orange Headlamp](https://github.com/javidahmed64592/Valheim-DvergrHeadlamp/raw/main/images/model_orange_lamp.png) | ![Pink Headlamp](https://github.com/javidahmed64592/Valheim-DvergrHeadlamp/raw/main/images/model_pink_lamp.png) |
+| Red | Orange | Pink |
+| ![Blue Headlamp](https://github.com/javidahmed64592/Valheim-DvergrHeadlamp/raw/main/images/model_blue_lamp.png) | ![Green Headlamp](https://github.com/javidahmed64592/Valheim-DvergrHeadlamp/raw/main/images/model_green_lamp.png) | ![Plain Headlamp](https://github.com/javidahmed64592/Valheim-DvergrHeadlamp/raw/main/images/model_neutral_lamp.png) |
+| Blue | Green | Plain |
+
+| | | |
+| :---: | :---: | :---: |
+| ![Red Headlamp](https://github.com/javidahmed64592/Valheim-DvergrHeadlamp/raw/main/images/outside_red_lamp.png) | ![Orange Headlamp](https://github.com/javidahmed64592/Valheim-DvergrHeadlamp/raw/main/images/outside_orange_lamp.png) | ![Pink Headlamp](https://github.com/javidahmed64592/Valheim-DvergrHeadlamp/raw/main/images/outside_pink_lamp.png) |
+| Red | Orange | Pink |
+| ![Blue Headlamp](https://github.com/javidahmed64592/Valheim-DvergrHeadlamp/raw/main/images/outside_blue_lamp.png) | ![Green Headlamp](https://github.com/javidahmed64592/Valheim-DvergrHeadlamp/raw/main/images/outside_green_lamp.png) | ![Plain Headlamp](https://github.com/javidahmed64592/Valheim-DvergrHeadlamp/raw/main/images/outside_neutral_lamp.png) |
+| Blue | Green | Plain |
 
 ## Brightness
 
