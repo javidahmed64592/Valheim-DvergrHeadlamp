@@ -30,11 +30,11 @@ internal sealed class HeadlampColour(string prefab, string token, string gem, Co
     public static readonly IReadOnlyList<HeadlampColour> All =
     [
         Neutral,
-        new("DvergrHeadlamp_Red", "$item_dvergrheadlamp_red", "Ruby", new Color(1f, 0.28f, 0.22f)),
-        new("DvergrHeadlamp_Orange", "$item_dvergrheadlamp_orange", "Amber", new Color(1f, 0.6f, 0.18f)),
-        new("DvergrHeadlamp_Pink", "$item_dvergrheadlamp_pink", "AmberPearl", new Color(1f, 0.68f, 0.84f)),
         new("DvergrHeadlamp_Blue", "$item_dvergrheadlamp_blue", "GreydwarfEye", new Color(0.35f, 0.6f, 1f)),
         new("DvergrHeadlamp_Green", "$item_dvergrheadlamp_green", "Guck", new Color(0.45f, 1f, 0.35f)),
+        new("DvergrHeadlamp_Orange", "$item_dvergrheadlamp_orange", "Amber", new Color(1f, 0.6f, 0.18f)),
+        new("DvergrHeadlamp_Pink", "$item_dvergrheadlamp_pink", "AmberPearl", new Color(1f, 0.68f, 0.84f)),
+        new("DvergrHeadlamp_Red", "$item_dvergrheadlamp_red", "Ruby", new Color(1f, 0.28f, 0.22f)),
     ];
 
     private static Dictionary<string, HeadlampColour> _byPrefab;
