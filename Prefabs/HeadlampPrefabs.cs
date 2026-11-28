@@ -46,6 +46,12 @@ internal static class HeadlampPrefabs
 
             CustomItem item = new(colour.Prefab, CircletPrefab, config);
             Recolour(item.ItemPrefab, colour.Light);
+            ItemDrop.ItemData.SharedData shared = item.ItemDrop.m_itemData.m_shared;
+            if (shared.m_icons is { Length: > 0 })
+            {
+                shared.m_icons = [HeadlampIcons.Recolour(shared.m_icons[0], colour)];
+            }
+
             _ = ItemManager.Instance.AddItem(item);
         }
     }
@@ -56,6 +62,11 @@ internal static class HeadlampPrefabs
         foreach (Light light in prefab.GetComponentsInChildren<Light>(includeInactive: true))
         {
             light.color = colour;
+
+            // Sets the brightness the wearer chose (HeadlampBrightness).
+            HeadlampLight brightness = light.gameObject.AddComponent<HeadlampLight>();
+            brightness.BaseIntensity = light.intensity;
+            brightness.BaseRange = light.range;
         }
 
         foreach (Renderer renderer in prefab.GetComponentsInChildren<Renderer>(includeInactive: true))

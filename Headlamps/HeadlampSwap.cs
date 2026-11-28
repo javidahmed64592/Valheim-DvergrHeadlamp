@@ -96,6 +96,15 @@ internal static class HeadlampSwap
     }
 
     /// <summary>
+    /// The colours are only learned once the plain Headlamp's recipe is, so a gem alone doesn't reveal them.
+    /// </summary>
+    public static bool Unlocked(Player player, Recipe recipe)
+    {
+        HeadlampColour target = HeadlampColour.Of(recipe);
+        return target == null || target.IsNeutral || player.IsRecipeKnown(HeadlampColour.Neutral.Token);
+    }
+
+    /// <summary>
     /// After the game checks a recipe's requirements: a colour's recipe also needs a headlamp of another colour to
     /// swap, so the gem alone doesn't make one.
     /// </summary>

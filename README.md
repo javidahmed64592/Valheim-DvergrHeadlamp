@@ -30,14 +30,20 @@ At a Workbench, each colour has its own recipe. Crafting one swaps the headlamp 
 | Green  | 1 Guck            |
 | Plain  | Free              |
 
+- The colours show up once you've learned the plain Headlamp's recipe. Each headlamp's icon shows its colour.
 - Switch between colours as often as you like; each switch costs the gem for the new colour.
 - While you have a coloured headlamp, the plain Headlamp's recipe costs nothing and turns it back to white light.
 - With several headlamps, the one you're wearing is changed first.
 - Other players see your light's colour.
 
+## Brightness
+
+While wearing a headlamp, press `I` to change its brightness: **Dim**, **Normal**, **Bright** or **Off**. A message shows the new level. Your character remembers it, and other players see it too.
+
 ## Configuration
 
-The mod has no settings.
+Settings are in the BepInEx config file `javidahmed64592.dvergrheadlamp.cfg`.
+The brightness keybind has a key and a `Modifier` (`None`, `Shift`, `Ctrl` or `Alt`), both picked from a list, so combos like Shift + I can be bound.
 
 ## Compatibility
 
