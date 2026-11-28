@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.1.1
 
 - The descriptions call the colour costs materials rather than gems, as Guck and Greydwarf Eyes aren't gems.
 
