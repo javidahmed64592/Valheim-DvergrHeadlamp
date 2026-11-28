@@ -7,7 +7,7 @@ namespace DvergrHeadlamp.Headlamps;
 /// <summary>
 /// One colour of headlamp. Each is its own item, so other players see its light without any syncing of our own.
 /// </summary>
-internal sealed class HeadlampColour(string prefab, string token, string gem, Color light)
+internal sealed class HeadlampColour(string prefab, string token, string ingredient, Color light)
 {
     /// <summary>The item's prefab name.</summary>
     public string Prefab { get; } = prefab;
@@ -16,12 +16,12 @@ internal sealed class HeadlampColour(string prefab, string token, string gem, Co
     public string Token { get; } = token;
 
     /// <summary>The item that gives this colour, or null for the plain headlamp.</summary>
-    public string Gem { get; } = gem;
+    public string Ingredient { get; } = ingredient;
 
     /// <summary>The colour of the lamp's light and of its glowing stone.</summary>
     public Color Light { get; } = light;
 
-    public bool IsNeutral => Gem == null;
+    public bool IsNeutral => Ingredient == null;
 
     /// <summary>The plain headlamp, crafted new, then every colour.</summary>
     public static readonly HeadlampColour Neutral =

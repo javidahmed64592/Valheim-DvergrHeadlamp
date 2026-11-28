@@ -3,8 +3,8 @@
   <PropertyGroup>
     <TargetFramework>net472</TargetFramework>
     <AssemblyName>DvergrHeadlamp</AssemblyName>
-    <Description>Craft a Dvergr headlamp early on and change its light colour at a workbench with an easy gem.</Description>
-    <Version>0.1.0</Version>
+    <Description>Craft a Dvergr headlamp early on and change its light colour at a workbench with one easy-to-find material.</Description>
+    <Version>0.1.1</Version>
     <LangVersion>latest</LangVersion>
     <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
   </PropertyGroup>

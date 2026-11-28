@@ -3,7 +3,7 @@ using UnityEngine;
 namespace DvergrHeadlamp.Headlamps;
 
 /// <summary>
-/// Changing a headlamp's colour at the workbench. Each colour's recipe takes one gem and swaps the headlamp you have
+/// Changing a headlamp's colour at the workbench. Each colour's recipe takes one material and swaps the headlamp you have
 /// for that colour, keeping its slot, durability and maker, and putting it back on if you were wearing it. The plain
 /// headlamp's recipe is crafted new from copper and a surtling core, but while you have a coloured headlamp it's a
 /// free swap back to plain instead.
@@ -96,7 +96,7 @@ internal static class HeadlampSwap
     }
 
     /// <summary>
-    /// The colours are only learned once the plain Headlamp's recipe is, so a gem alone doesn't reveal them.
+    /// The colours are only learned once the plain Headlamp's recipe is, so the material alone doesn't reveal them.
     /// </summary>
     public static bool Unlocked(Player player, Recipe recipe)
     {
@@ -106,7 +106,7 @@ internal static class HeadlampSwap
 
     /// <summary>
     /// After the game checks a recipe's requirements: a colour's recipe also needs a headlamp of another colour to
-    /// swap, so the gem alone doesn't make one.
+    /// swap, so the material alone doesn't make one.
     /// </summary>
     public static bool HaveHeadlampFor(Player player, Recipe recipe)
     {

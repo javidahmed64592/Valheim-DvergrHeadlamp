@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.1
+
+- The descriptions call the colour costs materials rather than gems, as Guck and Greydwarf Eyes aren't gems.
+
 ## 0.1.0
 
 - New item, the **Headlamp**: a Dvergr circlet with a lamp, crafted at a Workbench from 1 Copper and 1 Surtling core. Same armour and durability as the Dvergr Circlet, with soft white light.
