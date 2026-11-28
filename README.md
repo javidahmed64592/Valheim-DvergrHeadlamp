@@ -6,6 +6,8 @@
 
 Craft a Dvergr headlamp early on and change its light colour at a workbench with one easy-to-find material.
 
+![Headlamps](https://github.com/javidahmed64592/Valheim-DvergrHeadlamp/raw/main/images/headlamps.png)
+
 The **Headlamp** looks like the Dvergr Circlet that Haldor sells and lights your way the same, but you can make it yourself once you have copper, and give its light a colour of your choice.
 
 | Without a headlamp | With the Headlamp |
