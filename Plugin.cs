@@ -19,7 +19,7 @@ public class DvergrHeadlampPlugin : BaseUnityPlugin
 {
     public const string PluginGUID = "javidahmed64592.dvergrheadlamp";
     public const string PluginName = "Dvergr Headlamp";
-    public const string PluginVersion = "0.1.1";
+    public const string PluginVersion = "0.2.0";
 
     internal static ManualLogSource _log;
 
@@ -48,13 +48,15 @@ public class DvergrHeadlampPlugin : BaseUnityPlugin
     }
 
     /// <summary>
-    /// Reads the brightness key. If a patch breaks while playing, the mod turns itself off; the colour recipes go with
-    /// it, as they'd make a second headlamp without the swap.
+    /// Reads the brightness key, and sets emptied stands and pets back to normal brightness. If a patch breaks while
+    /// playing, the mod turns itself off; the colour recipes go with it, as they'd make a second headlamp without the
+    /// swap.
     /// </summary>
     [System.Diagnostics.CodeAnalysis.SuppressMessage("Performance", "CA1822", Justification = "Unity message")]
     private void Update()
     {
         HeadlampBrightness.Update(Player.m_localPlayer);
+        HolderBrightness.Update();
 
         if (_recipes && !SafePatcher.ModEnabled && ObjectDB.instance != null)
         {

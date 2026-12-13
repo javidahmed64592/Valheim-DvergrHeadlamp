@@ -8,7 +8,8 @@ namespace DvergrHeadlamp.Headlamps;
 
 /// <summary>
 /// How bright the headlamp shines, cycled with a key while wearing one. Each character remembers its own, and it's
-/// shared through the player's network data so everyone sees the same light (HeadlampLight applies it).
+/// shared through the player's network data so everyone sees the same light (HeadlampLight applies it). Looking at a
+/// stand or pet with a headlamp, the same key changes that headlamp instead (HolderBrightness).
 /// </summary>
 internal static class HeadlampBrightness
 {
@@ -31,7 +32,8 @@ internal static class HeadlampBrightness
     public static void BindConfig(ConfigFile config)
     {
         _key = KeyBinding.Bind(config, "Keybinds", "Brightness", KeyCode.I, KeyModifier.None,
-            "While wearing a headlamp, changes its brightness: dim, normal, bright or off. Other players see it too.");
+            "Changes a headlamp's brightness: dim, normal, bright or off. Works on the one you're wearing, or on one on the " +
+            "item stand, armour stand or pet you're looking at. Other players see it too.");
     }
 
     /// <summary>How much brighter than the Dvergr Circlet's light each level is; 0 is off.</summary>
@@ -46,7 +48,23 @@ internal static class HeadlampBrightness
         };
     }
 
-    /// <summary>Each frame: shares the character's brightness and reads the key.</summary>
+    /// <summary>The level after this one, back to dim after off.</summary>
+    public static Level Next(Level level)
+    {
+        return (Level)(((int)level + 1) % 4);
+    }
+
+    /// <summary>The hover text line for a holder's headlamp: the key and its current level.</summary>
+    public static string HoverLine(ZNetView holder)
+    {
+        return Localization.instance.Localize("\n[<color=yellow><b>" + _key + "</b></color>] $dvergrheadlamp_brightness",
+            LevelToken(HolderBrightness.Current(holder)));
+    }
+
+    /// <summary>
+    /// Each frame: shares the character's brightness and reads the key. Looking at a stand or pet with a headlamp, the
+    /// key changes that one; otherwise the one being worn.
+    /// </summary>
     public static void Update(Player player)
     {
         if (player == null || player.m_nview == null || !player.m_nview.IsValid() || !player.m_nview.IsOwner())
@@ -61,16 +79,35 @@ internal static class HeadlampBrightness
             zdo.Set(ZdoKey, (int)level);
         }
 
-        if (Blocked() || HeadlampColour.Of(player.m_helmetItem) == null || !_key.IsDown())
+        if (Blocked() || !_key.IsDown())
         {
             return;
         }
 
-        level = (Level)(((int)level + 1) % 4);
+        ZNetView holder = HolderBrightness.Hovered(player);
+        if (holder != null)
+        {
+            Level held = HolderBrightness.Cycle(holder);
+            player.Message(MessageHud.MessageType.TopLeft,
+                Localization.instance.Localize("$dvergrheadlamp_brightness_on", HolderBrightness.NameOf(holder), LevelToken(held)));
+            return;
+        }
+
+        if (HeadlampColour.Of(player.m_helmetItem) == null)
+        {
+            return;
+        }
+
+        level = Next(level);
         player.m_customData[SaveKey] = ((int)level).ToString(System.Globalization.CultureInfo.InvariantCulture);
         zdo.Set(ZdoKey, (int)level);
-        player.Message(MessageHud.MessageType.TopLeft,
-            Localization.instance.Localize("$dvergrheadlamp_brightness", "$dvergrheadlamp_level_" + level.ToString().ToLowerInvariant()));
+        player.Message(MessageHud.MessageType.TopLeft, Localization.instance.Localize("$dvergrheadlamp_brightness", LevelToken(level)));
+    }
+
+    /// <summary>The level's name in the player's language: Localize doesn't translate the words it's given.</summary>
+    private static string LevelToken(Level level)
+    {
+        return Localization.instance.Localize("$dvergrheadlamp_level_" + level.ToString().ToLowerInvariant());
     }
 
     private static Level Saved(Player player)
