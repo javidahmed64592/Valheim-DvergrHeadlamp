@@ -104,9 +104,10 @@ internal static class HeadlampBrightness
         player.Message(MessageHud.MessageType.TopLeft, Localization.instance.Localize("$dvergrheadlamp_brightness", LevelToken(level)));
     }
 
+    /// <summary>The level's name in the player's language: Localize doesn't translate the words it's given.</summary>
     private static string LevelToken(Level level)
     {
-        return "$dvergrheadlamp_level_" + level.ToString().ToLowerInvariant();
+        return Localization.instance.Localize("$dvergrheadlamp_level_" + level.ToString().ToLowerInvariant());
     }
 
     private static Level Saved(Player player)
