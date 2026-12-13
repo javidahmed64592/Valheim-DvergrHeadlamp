@@ -61,6 +61,13 @@ At a Workbench, each colour has its own recipe. Crafting one swaps the headlamp 
 
 While wearing a headlamp, press `I` to change its brightness: **Dim**, **Normal**, **Bright** or **Off**. A message shows the new level. Your character remembers it, and other players see it too.
 
+Headlamps on an **item stand**, an **armour stand** or a **pet** (worn in its head slot with [Bonded Companion](https://thunderstore.io/c/valheim/p/Aestelwen/BondedCompanion/)) have their own brightness. Look at one and press `I`; the hover text shows the key and the current level.
+
+- Each stand or pet keeps its level, saved with the world, and every player sees it.
+- Anyone a ward lets use a stand can change its headlamp; only a pet's owner can change the pet's.
+- When the headlamp is taken off, the stand or pet goes back to Normal for the next one.
+- A headlamp on the ground always shines at Normal.
+
 ## Configuration
 
 Settings are in the BepInEx config file `javidahmed64592.dvergrheadlamp.cfg`.

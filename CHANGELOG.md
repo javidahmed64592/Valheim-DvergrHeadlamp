@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.0
+
+- Headlamps on item stands, armour stands and pets (with Bonded Companion) can be dimmed, brightened or turned off: look at one and press `I`. The hover text shows the key and the current level.
+- Each stand or pet keeps its own level, saved with the world and seen by every player. Pets: only their owner can change it; stands: anyone the ward lets use them.
+- A stand or pet goes back to normal brightness when its headlamp is taken off.
+
 ## 0.1.1
 
 - The descriptions call the colour costs materials rather than gems, as Guck and Greydwarf Eyes aren't gems.
