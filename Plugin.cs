@@ -39,6 +39,8 @@ public class DvergrHeadlampPlugin : BaseUnityPlugin
         HeadlampBrightness.BindConfig(Config);
         Translations.Load();
         PrefabManager.OnVanillaPrefabsAvailable += RegisterItems;
+
+        ConfigReload.Watch(this, Logger);
     }
 
     private static void RegisterItems()
@@ -73,6 +75,7 @@ public class DvergrHeadlampPlugin : BaseUnityPlugin
 
     private void OnDestroy()
     {
+        ConfigReload.Stop();
         _harmony?.UnpatchSelf();
     }
 }

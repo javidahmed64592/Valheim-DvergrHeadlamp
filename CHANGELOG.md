@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- **Settings apply live:** saving the config file applies the changes straight away, without a restart. The log lists the settings that changed.
+
 ## 0.2.0
 
 - Headlamps on item stands, armour stands and pets (with Bonded Companion) can be dimmed, brightened or turned off: look at one and press `I`. The hover text shows the key and the current level.
