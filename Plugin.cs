@@ -19,7 +19,7 @@ public class DvergrHeadlampPlugin : BaseUnityPlugin
 {
     public const string PluginGUID = "javidahmed64592.dvergrheadlamp";
     public const string PluginName = "Dvergr Headlamp";
-    public const string PluginVersion = "0.2.0";
+    public const string PluginVersion = "0.3.0";
 
     internal static ManualLogSource _log;
 
