@@ -72,6 +72,7 @@ Headlamps on an **item stand**, an **armour stand** or a **pet** (worn in its he
 
 Settings are in the BepInEx config file `javidahmed64592.dvergrheadlamp.cfg`.
 The brightness keybind has a key and a `Modifier` (`None`, `Shift`, `Ctrl` or `Alt`), both picked from a list, so combos like Shift + I can be bound.
+Changes saved to the file apply straight away.
 
 ## Compatibility
 
