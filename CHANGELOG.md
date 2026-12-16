@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- The mod's safety net for game updates takes less time each frame. Nothing changes in play.
+
 ## 0.3.0
 
 - **Settings apply live:** saving the config file applies the changes straight away, without a restart. The log lists the settings that changed.
